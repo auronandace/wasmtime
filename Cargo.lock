@@ -3241,13 +3241,13 @@ dependencies = [
 [[package]]
 name = "rustix"
 version = "1.1.7"
-source = "git+https://github.com/auronandace/rustix.git?branch=redox-sockopt#c6366e2d805f4fb4ecc429086c0a793e963e24b8"
+source = "git+https://github.com/auronandace/rustix.git?branch=redox-sockopt#b9c2e004db326d34e18f1e77001ce40d05e35ecd"
 dependencies = [
  "bitflags 2.11.1",
  "errno",
  "libc",
  "linux-raw-sys 0.12.1",
- "windows-sys 0.52.0",
+ "windows-sys 0.61.2",
 ]
 
 [[package]]
